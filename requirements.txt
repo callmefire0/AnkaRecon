@@ -1,0 +1,40 @@
+    _    _   _ _  __    _    ____  _____ ____ ___  _   _ 
+   / \  | \ | | |/ /   / \  |  _ \| ____/ ___/ _ \| \ | |
+  / _ \ |  \| | ' /   / _ \ | |_) |  _|| |  | | | |  \| |
+ / ___ \| |\  | . \  / ___ \|  _ <| |__| |__| |_| | |\  |
+/_/   \_\_| \_|_|\_\/_/   \_\_| \_\_____\____\___/|_| \_|
+
+makinenizde python3 ve pandas kütüphanesi kurulu olmalı:
+
+pip install pandas
+
+tool kullanımı: 
+
+python ankarecon.py /hedef/veri/klasoru
+
+# windows
+python ankarecon.py C:\Users\Kullanici\Desktop\veritabanlari
+
+taranacak klasör ve tool aynı klasördeyse yalnızca "python ankarecon.py" yazmanız yeterli.
+
+English:
+
+    _    _   _ _  __    _    ____  _____ ____ ___  _   _ 
+   / \  | \ | | |/ /   / \  |  _ \| ____/ ___/ _ \| \ | |
+  / _ \ |  \| | ' /   / _ \ | |_) |  _|| |  | | | |  \| |
+ / ___ \| |\  | . \  / ___ \|  _ <| |__| |__| |_| | |\  |
+/_/   \_\_| \_|_|\_\/_/   \_\_| \_\_____\____\___/|_| \_|
+
+Python 3 and the pandas library must be installed on your machine:
+
+pip install pandas
+
+Tool usage:
+
+python ankarecon.py /target/data/folder
+
+# windows
+python ankarecon.py C:\Users\User\Desktop\databases
+
+If the target folder and the tool are in the same directory, simply running "python ankarecon.py" is enough.
+
